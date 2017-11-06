@@ -25,7 +25,7 @@ RewriteRule ^/$ /page_cache/index.html [QSA]
 RewriteCond %{THE_REQUEST} ^(GET|HEAD)
 RewriteCond %{REQUEST_URI} ^([^.]+)/?$
 RewriteCond %{DOCUMENT_ROOT}/page_cache/%1.html -f
-RewriteRule ^([^.]+)$ page_cache/$1.html [QSA]
+RewriteRule ^([^.]+)$ /page_cache/$1.html [QSA]
 ```
 
 Nginx
