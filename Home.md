@@ -28,7 +28,7 @@ RewriteCond %{DOCUMENT_ROOT}/page_cache/%1.html -f
 RewriteRule ^([^.]+)$ /page_cache/$1.html [QSA]
 ```
 
-Nginx
+NGINX
 -----
 
 ```nginx
